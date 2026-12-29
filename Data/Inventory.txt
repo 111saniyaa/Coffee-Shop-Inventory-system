@@ -1,0 +1,4 @@
+Oat Milk,3,7.49,Milk,Oatly
+Paper Cups,34,6.99,Supplies,Dixie
+Matcha,5,2.99,Tea,FoodDepot
+Coconut milk,20,4.99,milk,Costco
